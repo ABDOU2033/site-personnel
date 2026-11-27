@@ -1,0 +1,34 @@
+:root{--bg:#f6f8fb;--ink:#1b2430;--navy:#12263f;--teal:#13a89e;--card:#fff;--muted:#5b6778}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+header{background:var(--navy);color:#fff;padding:1rem 1.5rem}
+header h1{margin:0 0 .5rem;font-size:1.4rem}
+nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.4rem}
+nav a{display:block;color:#dfe8f3;text-decoration:none;padding:.35rem .7rem;border-radius:6px;font-size:.92rem}
+nav a:hover,nav a.active{background:var(--teal);color:#fff}
+main{max-width:960px;margin:1.5rem auto;padding:0 1rem}
+h2{color:var(--navy);border-left:5px solid var(--teal);padding-left:.6rem}
+section,article{background:var(--card);border-radius:10px;padding:1.2rem 1.5rem;margin-bottom:1.2rem;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.hero{display:flex;gap:1.5rem;align-items:center;flex-wrap:wrap}
+.socials a{display:inline-block;margin:.2rem .4rem .2rem 0;padding:.3rem .8rem;background:var(--navy);color:#fff;border-radius:20px;text-decoration:none;font-size:.9rem}
+.socials a:hover{background:var(--teal)}
+.badges{display:flex;flex-wrap:wrap;gap:.5rem;padding:0;list-style:none}
+.badges li{background:#e3f6f4;color:#0b6e67;padding:.25rem .8rem;border-radius:20px;font-size:.9rem}
+.date{color:var(--muted);font-size:.9rem}
+table{width:100%;border-collapse:collapse}
+th,td{border:1px solid #d6dde6;padding:.5rem;text-align:left}
+th{background:var(--navy);color:#fff}
+figure{margin:0;display:inline-block;text-align:center}
+figure img{max-width:260px;border-radius:8px;background:#dde5ee}
+figcaption{font-size:.85rem;color:var(--muted)}
+label{display:block;margin:.6rem 0 .2rem;font-weight:600}
+input[type=text],input[type=email],textarea,select{width:100%;padding:.5rem;border:1px solid #b8c3d1;border-radius:6px;font:inherit}
+button,input[type=submit]{background:var(--teal);color:#fff;border:0;padding:.6rem 1.4rem;border-radius:6px;font-size:1rem;cursor:pointer;margin-top:.8rem}
+button:hover{background:#0e8a82}
+.question{margin-bottom:1rem}.question p{font-weight:600;margin:.2rem 0}
+.question label{font-weight:400;margin:.1rem 0}
+.ok{color:#0b7a3b;font-weight:600}.ko{color:#b3261e;font-weight:600}
+#resultat{display:none}
+footer{text-align:center;color:var(--muted);padding:1.5rem;font-size:.9rem}
+@media(max-width:600px){.hero{justify-content:center;text-align:center}}
+.cert img{width:100%;max-width:420px}
